@@ -39,7 +39,7 @@ Press Finish.
 
 Uncheck everything except target-definition:
 
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/04554d877e7c07051eaff21975ebe462/Capture3.PNG)
 
 Press Finish.
 
