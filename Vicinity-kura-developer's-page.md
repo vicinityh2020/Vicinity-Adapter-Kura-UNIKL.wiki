@@ -68,7 +68,7 @@ New locations should be like:
 ![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/862d3fe43f0849bc6cdac58f511ab41f/Capture7.PNG)
 
 
-Theoretically now the workspace is ready for Eclipse Kura Development, but for VICINITY there is also REST API needed. How to configure it read here: https://cpsgit.informatik.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/wikis/Eclipse-Kura-with-Jersey
+Theoretically now the workspace is ready for Eclipse Kura Development, but for VICINITY there is also REST API needed. How to configure it read here: https://github.com/vicinityh2020/Vicinity-Adapter-Kura-UNIKL/wiki/Eclipse-kura-with-jersey
 
 After adding "OSGi - JAX-RS Connector" and "OSGi - JAX-RS Providers" Target Platform should be reloaded:
 
