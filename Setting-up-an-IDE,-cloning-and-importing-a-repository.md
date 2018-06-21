@@ -86,6 +86,6 @@ In the new versions of Eclipse The Plug-in Development Environment (PDE) is not 
 
  Unable to create component description
  It will be impossible to build any plugin.
-
+![](https://ibb.co/kFZ1H8)
 
 To fix this go to Help -> Install New Software... -> search in all repositories for PDE or Plug-in Development Environment and install it.
