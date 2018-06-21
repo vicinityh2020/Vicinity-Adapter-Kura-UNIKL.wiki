@@ -46,11 +46,11 @@ Press Finish.
 
  Now IDE screen should look like:
 
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/2d5d43b8d5b9fa31a6134ba65545f9a3/Capture4.PNG)
 
 
 so, workspace should be configured.
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/706cc435607f1ba46db53b4a7bcc8e59/Capture5.PNG)
 
  Open kura-equinox_3.11.1.target file and edit locations:
 
@@ -61,18 +61,17 @@ New locations should be like:
 
 ..\vicinity\kura-ws\user_workspace_archive_3.1.0.zip_expanded\target-definition\common\repository\plugins
 ..\vicinity\kura-ws\user_workspace_archive_3.1.0.zip_expanded\target-definition\equinox_3.11.1\repository\plugins
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/b51ddfef76649a7b9c4c0f83c311fb5b/Capture6.PNG)
 
 
  If locations do not indicate an error anymore, click on "Set as Active Target Platform" (Right upper corner):
-
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/862d3fe43f0849bc6cdac58f511ab41f/Capture7.PNG)
 
 
 Theoretically now the workspace is ready for Eclipse Kura Development, but for VICINITY there is also REST API needed. How to configure it read here: https://cpsgit.informatik.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/wikis/Eclipse-Kura-with-Jersey
 
 After adding "OSGi - JAX-RS Connector" and "OSGi - JAX-RS Providers" Target Platform should be reloaded:
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/9543812f99fd216c2e7a91792ca6c511/Capture9.PNG)
 
 
 And this should fix errors in integrator, VicinityObjectInterface and philipshue projects.
