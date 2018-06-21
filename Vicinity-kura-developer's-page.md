@@ -50,11 +50,12 @@ Press Finish.
 
 
 so, workspace should be configured.
+
 ![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/706cc435607f1ba46db53b4a7bcc8e59/Capture5.PNG)
 
  Open kura-equinox_3.11.1.target file and edit locations:
 
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/706cc435607f1ba46db53b4a7bcc8e59/Capture5.PNG)
 
 
 New locations should be like:
@@ -65,12 +66,14 @@ New locations should be like:
 
 
  If locations do not indicate an error anymore, click on "Set as Active Target Platform" (Right upper corner):
+
 ![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/862d3fe43f0849bc6cdac58f511ab41f/Capture7.PNG)
 
 
 Theoretically now the workspace is ready for Eclipse Kura Development, but for VICINITY there is also REST API needed. How to configure it read here: https://cpsgit.informatik.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/wikis/Eclipse-Kura-with-Jersey
 
 After adding "OSGi - JAX-RS Connector" and "OSGi - JAX-RS Providers" Target Platform should be reloaded:
+
 ![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/9543812f99fd216c2e7a91792ca6c511/Capture9.PNG)
 
 
@@ -85,6 +88,6 @@ In the new versions of Eclipse The Plug-in Development Environment (PDE) is not 
 
  Unable to create component description
  It will be impossible to build any plugin.
-![](https://ibb.co/kFZ1H8)
+
 
 To fix this go to Help -> Install New Software... -> search in all repositories for PDE or Plug-in Development Environment and install it.
