@@ -12,15 +12,20 @@ Below are my steps for quick environment setup.
 To keep everything in one place I created the folder "vicinity" (can be found in attachment here or in git repo), where I copied folder with eclipse IDE and created folder for storing Eclipse workspace. So the structure is:
 
 vicinity\
+
 vicinity\eclipse
+
 vicinity\kura-ws
 
 * Install git if it's not installed, go to vicinity\ folder and clone vicinity-adapter-UNIKL-Kura repository there, so the structure looks like this:
 
 
 vicinity\
+
 vicinity\eclipse
+
 vicinity\kura-ws
+
 vicinity\vicinity-adapter-UNIKL-Kura
 
 * Launch eclipse and set created folder "vicinity\kura-ws" as a workspace.
